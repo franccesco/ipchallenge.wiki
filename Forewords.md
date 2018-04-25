@@ -1,7 +1,7 @@
 # What this is about?
 These are a series of challenges that will present simple tests to force you to learn about how to code a basic Class in Python, from creating a simple folder or a file, to handle Exceptions, JSON data, Code Coverage and Continuous Integration.
 
-# What this is _reaaally_ about?
+# But technically, what this is _reaaally_ about?
 IPChallenge is a series of challenges that will guide you in the process to create a simple Class that request Geolocation information about an IP Address from [IPInfo.io](https://ipinfo.io/). Through this creation process you will have to handle (and learn) a little bit of JSON data, dictionaries, handle HTTP requests, iteration, and writing files.
 
 # Who is your audience?
