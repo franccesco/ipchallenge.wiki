@@ -1,4 +1,5 @@
 ## How To Start
+* [Forewords](https://github.com/franccesco/ipchallenge/wiki/Forewords)
 * [Setting Up Everything](https://github.com/franccesco/ipchallenge/wiki/Setting-Up)
 
 ***
