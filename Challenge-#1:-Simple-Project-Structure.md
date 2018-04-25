@@ -1,4 +1,5 @@
 **Difficulty:** :star:
+
 **Test Trigger:** `pipenv run python -m unittest tests/test_challenge_1.py -f`
 ***
 ## Instructions:
