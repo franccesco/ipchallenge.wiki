@@ -1,5 +1,8 @@
-# What this is all about?
-IPChallenge is a series of challenges that will guide you to create a simple Class that request information about a IPAddress from [IPInfo.io](https://ipinfo.io/), through this creating process you will have to handle (and learn) a little bit of JSON data and how to handle HTTP GET requests.
+# What this is about?
+These are a series of challenges that will present simple tests to force you to learn about how to code a basic Class in Python, from creating a simple folder or a file, to handle Exceptions, JSON data, Code Coverage and Continuous Integration.
+
+# What this is _reaaally_ about?
+IPChallenge is a series of challenges that will guide you in the process to create a simple Class that request Geolocation information about an IP Address from [IPInfo.io](https://ipinfo.io/). Through this creation process you will have to handle (and learn) a little bit of JSON data, dictionaries, handle HTTP requests, iteration, and writing files.
 
 # Who is your audience?
 Beginners. People who wants to get into Python and OOP (**O**bject **O**riented **P**rogramming) and have handle a few script. Although, if you don't know anything about OOP, or how to import, or how to make a GET request in python, you don't have to worry, this is a _challenge_ after all, and it is no fun if you already know how to code. Failing a test will **force** you to learn more about a subject.
