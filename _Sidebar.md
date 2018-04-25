@@ -1,3 +1,8 @@
+## How To Start
+* [Setting Up Everything](https://github.com/franccesco/ipchallenge/wiki/Setting-Up)
+
+***
+
 ## Challenges
 * [Simple Project Structure](https://github.com/franccesco/ipchallenge/wiki/Challenge-%231:-Simple-Project-Structure)
 * [Class Creation and Imports](https://github.com/franccesco/ipchallenge/wiki/Challenge-%232:-Class-Creation-and-Imports)
