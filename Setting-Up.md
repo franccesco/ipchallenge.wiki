@@ -31,7 +31,7 @@ pipenv install -d
 Challenges are inside the folder `test`, they're **[Unit Tests](http://www.diveintopython3.net/unit-testing.html)**, these tests will _fail_ if you haven't met the requirements for making them _pass_, let's start with the first one, shall we?
 
 ## First test howto
-Now that we have set up our environment, we will start the first challenge I'll teach you how to pass the test (this one's a freebie). Open your terminal and head to the project's root folder.
+Now that we have set up our environment, we will start the first challenge and I'll teach you how to pass the test (this one's a freebie). Open your terminal and head to the project's root folder.
 ```
 .
 ├── LICENSE
