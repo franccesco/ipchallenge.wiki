@@ -21,3 +21,9 @@ modules/ipinfo.py:11 in public method `__iter__`:
         D105: Missing docstring in magic method
 ```
 * Try documenting the modules and methods that needs documentation and run the test again until it returns **OK**.
+
+***
+## Documentation
+* [**Docstrings** - python.org](https://www.python.org/dev/peps/pep-0257/#one-line-docstrings)
+* [**PEP8: String Quotes** - pep8.org](http://pep8.org/#string-quotes)
+* [**Python Docstrings** - pythonforbeginners.com](http://www.pythonforbeginners.com/basics/python-docstrings/)
