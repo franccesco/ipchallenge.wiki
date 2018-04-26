@@ -20,7 +20,7 @@ modules/ipinfo.py:8 in public method `__repr__`:
 modules/ipinfo.py:11 in public method `__iter__`:
         D105: Missing docstring in magic method
 ```
-* Try documenting the modules and methods that needs documentation and run the test again until it returns **OK**.
+* Try documenting the modules and methods that needs documentation and run the test again until it returns **OK**. Keep documenting your function, methods, classes and modules from now on.
 
 ***
 ## Documentation
