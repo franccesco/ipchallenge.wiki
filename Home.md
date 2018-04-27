@@ -15,6 +15,7 @@ Welcome to IPChallenge, I hope that you enjoy, grind, and learn from these mini-
 * [Handling Exceptions](https://github.com/franccesco/ipchallenge/wiki/Challenge-%236:-Catch-Exceptions)
 * [Custom Exception Message](https://github.com/franccesco/ipchallenge/wiki/Challenge-%237:-Custom-Exception-Message)
 * [Jsonify Data and File Output](https://github.com/franccesco/ipchallenge/wiki/Challenge-%238:-Jsonify-and-Dump-Modules)
+* [Flake8 and Pylint](https://github.com/franccesco/ipchallenge/wiki/Challenge-%239:-Flake8-Your-Code)
 * [Unit Testing and Your Own Challenge](https://github.com/franccesco/ipchallenge/wiki/Challenge-%2310:-Add-Your-Own-Challenge-With-Unit-Testing)
 
 ***
