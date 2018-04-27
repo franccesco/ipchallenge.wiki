@@ -17,3 +17,9 @@ You can create a HTML report that will tell you if each line in your code is tes
 ![100% code coverage](https://i.imgur.com/zDieSBx.png)
 
 * Register on [Coveralls.io](https://coveralls.io/) and Update your Travis-CI test to upload the coverage percentage when the tests are successful
+
+***
+## Documentation
+* [**Python Coveralls.io** - coveralls.io](https://docs.coveralls.io/python)
+* [**python-coveralls** - z4r](https://github.com/z4r/python-coveralls)
+* [**Code Coverage** - wikipedia.org](https://en.wikipedia.org/wiki/Code_coverage)
