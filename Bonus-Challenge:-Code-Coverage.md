@@ -17,6 +17,8 @@ You can create a HTML report that will tell you if each line in your code is tes
 ![100% code coverage](https://i.imgur.com/zDieSBx.png)
 
 * Register on [Coveralls.io](https://coveralls.io/) and Update your Travis-CI test to upload the coverage percentage when the tests are successful
+* Your CI should run all the tests with `pipenv run coverage run -m unittest discover modules/`
+* Use the python-coveralls to upload your coverage status to coveralls.io
 
 ***
 ## Documentation
