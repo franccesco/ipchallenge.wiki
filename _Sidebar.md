@@ -14,7 +14,7 @@
 7. [Custom Exception Message](https://github.com/franccesco/ipchallenge/wiki/Challenge-%237:-Custom-Exception-Message)
 8. [Jsonify Data and File Output](https://github.com/franccesco/ipchallenge/wiki/Challenge-%238:-Jsonify-and-Dump-Modules)
 9. [Flake8 and Pylint](https://github.com/franccesco/ipchallenge/wiki/Challenge-%239:-Flake8-Your-Code)
-10. [Unit Testing and Your Own Challenge](https://github.com/franccesco/ipchallenge/wiki/Challenge-%2310:-Add-Your-Own-Challenge-With-Unit-Testing)
+10. [Unit Testing and a Custom Challenge](https://github.com/franccesco/ipchallenge/wiki/Challenge-%2310:-Unit-Testing-and-a-Custom-Challenge)
 
 ***
 
