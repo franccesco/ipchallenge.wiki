@@ -3,7 +3,8 @@
 
 ## Instructions
 
-* Set up a [Travis-CI](https://travis-ci.org/) account and set up your `travis.yml` to your repository, make sure to run the tests in your CI, sit down, hear the drums beating, and watch the CI fail or pass the build.
+* Set up a [Travis-CI](https://travis-ci.org/) account and set up your `travis.yml` to your repository, make sure to run the tests in your CI with `pipenv run python -m unittest discover modules/`
+* Sit down, hear the drums beating, and watch the CI fail or pass the build.
 * Add a badge to your forked repository to let the world know that your project is doing well.
 
 ***
