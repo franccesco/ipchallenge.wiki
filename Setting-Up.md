@@ -6,10 +6,9 @@ You will need the following toolset:
 
 ***
 # Setting up the environment
-
-## Clone the repository
+## Fork and Clone the repository
 ```bash
-$ git clone git@github.com:franccesco/ipchallenge.git
+$ git clone git@github.com:your_forked_repo/ipchallenge.git
 ```
 
 ## Install Pipenv
