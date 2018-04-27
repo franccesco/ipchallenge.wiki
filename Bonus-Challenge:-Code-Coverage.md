@@ -1,7 +1,4 @@
 ## Instructions
-There are two things that will :hankey: proof your code, and that is Code Coverage and Continuous Integration.
-
-### Code Coverage
 All the challenges are written using Unit Tests, these test make sure that your code works correctly, they _should_ test _each_ line of your code, yes, _EACH_ one of them. If a line is not tested then it means that it is _not_ needed **OR** you need to write a test for that line because your test skipped it.
 
 * Run all your test modules with the package `coverage`
