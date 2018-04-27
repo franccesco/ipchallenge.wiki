@@ -1,6 +1,6 @@
 **Difficulty:** :star::star::star::star::star:
 
-**Test:** `pipenv run python -m unittest tests/test_challenge_10.py -f`
+**Test:** `pipenv run python -m unittest discover modules/`
 
 ***
 ## Instructions(?)
