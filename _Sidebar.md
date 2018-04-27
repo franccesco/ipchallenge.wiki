@@ -19,4 +19,5 @@
 ***
 
 ## Bonus Challenge
-11. [Code Coverage](https://github.com/franccesco/ipchallenge/wiki/Bonus-Challenge:-Code-Coverage)
+11. [Continuous Integration](https://github.com/franccesco/ipchallenge/wiki/Bonus-Challenge:-Continuous-Integration)
+12. [Code Coverage](https://github.com/franccesco/ipchallenge/wiki/Bonus-Challenge:-Code-Coverage)
