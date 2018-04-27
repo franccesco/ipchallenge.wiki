@@ -19,3 +19,5 @@ Your test will **FAIL** if you receive a chained exception.
 * [**Handling Exceptions** - python.org](https://docs.python.org/3/tutorial/errors.html#handling-exceptions)
 * [**Python exception chaining** - StackOverflow.com](https://stackoverflow.com/questions/16414744/python-exception-chaining)
 * [**PEP 3134 -- Exception Chaining and Embedded Tracebacks** - python.org](https://www.python.org/dev/peps/pep-3134/)
+* [**Exception Attributes** - itmaybeahack.com](http://www.itmaybeahack.com/book/python-2.6/html/p02/p02c07_exceptions.html#exception-attributes)
+* [**How do I raise the same Exception with a custom message in Python?** - StackOverflow.com](https://stackoverflow.com/questions/9157210/how-do-i-raise-the-same-exception-with-a-custom-message-in-python)
