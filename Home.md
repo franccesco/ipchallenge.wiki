@@ -21,4 +21,5 @@ Welcome to IPChallenge, I hope that you enjoy, grind, and learn from these mini-
 ***
 
 ## Bonus Challenge
+* [Continuous Integration](https://github.com/franccesco/ipchallenge/wiki/Bonus-Challenge:-Continuous-Integration)
 * [Code Coverage](https://github.com/franccesco/ipchallenge/wiki/Bonus-Challenge:-Code-Coverage)
