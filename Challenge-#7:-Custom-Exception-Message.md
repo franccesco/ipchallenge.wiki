@@ -1,6 +1,6 @@
 **Difficulty:** :star::star::star::star:
 
-**Test:** `pipenv run python -m unittest tests/test_challenge_6.py -f`
+**Test:** `pipenv run python -m unittest tests/test_challenge_7.py -f`
 
 ***
 ## Instructions
