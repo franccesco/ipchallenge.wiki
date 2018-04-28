@@ -6,7 +6,7 @@
 ## Instructions(?)
 This challenge is empty, and waiting for you to fill it with your own test. Sometimes you need to push harder, that's a common thing when you're learning how to code, so I decided that _you_ should have control of at least the last test.
 
-To do this you will have to learn about Unit Testing, which is nothing really hard, I've been writing a **Difficulty** rating but nothing so far is actually _that_ difficult, in fact, if you open the previous test, from challenge #1 to #9 you will find out that _all_ the answers were there.
+To do this you will have to learn about Unit Testing, which is nothing really hard, I've been writing a **Difficulty** rating but nothing so far is actually _that_ difficult, in fact, if you open the previous test, from challenge #1 to #9 you will find out that _all_ the answers are there.
 
 Learning Unit Testing will only improve the way you work, it will teach you how to think better and to catch bugs before they catch _you_ off-guard. **When you're writing a test, you're writing expectations,** that is something you need to have in mind.
 
