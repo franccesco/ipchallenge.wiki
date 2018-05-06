@@ -4,8 +4,8 @@
 
 ***
 ## Instructions
-- [ ] Change the object representation of your class to return `Geolocation information of IP_ADDR` where **`IP_ADDR`** is equal to the IP address of the requested JSON data stored in `self.ip_data`
-- [ ] Create a iterable method that allows iteration in your class. **For** every **key and value** stored in the dictionary `self.ip_data` you should **yield** a `(key, value)` tuple, e.g: `('ip', '8.8.8.8')`. This way you should be able to _yield_ a generator.
+* Change the object representation of your class to return `Geolocation information of IP_ADDR` where **`IP_ADDR`** is equal to the IP address of the requested JSON data stored in `self.ip_data`
+* Create a iterable method that allows iteration in your class. **For** every **key and value** stored in the dictionary `self.ip_data` you should **yield** a `(key, value)` tuple, e.g: `('ip', '8.8.8.8')`. This way you should be able to _yield_ a generator.
 
 ***
 ## Documentation
